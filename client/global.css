@@ -1,0 +1,104 @@
+/** @import must precede all other statements */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 40 20% 10%; /* dark yellow-brown for text */
+
+    --card: 0 0% 100%;
+    --card-foreground: 40 20% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 40 20% 10%;
+
+    /* Primary Yellow */
+    --primary: 45 100% 50%;        /* vivid yellow */
+    --primary-foreground: 0 0% 10%; /* dark text on yellow */
+
+    --secondary: 48 100% 96%; /* pale yellow */
+    --secondary-foreground: 40 20% 20%;
+
+    --muted: 50 20% 94%; 
+    --muted-foreground: 40 15% 40%;
+
+    --accent: 48 100% 92%; 
+    --accent-foreground: 40 20% 20%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 48 20% 88%;
+    --input: 48 20% 88%;
+    --ring: 45 100% 50%;
+
+    --radius: 0.75rem;
+
+    /* Sidebar */
+    --sidebar-background: 45 20% 98%;
+    --sidebar-foreground: 40 20% 15%;
+    --sidebar-primary: 45 100% 50%;
+    --sidebar-primary-foreground: 0 0% 10%;
+    --sidebar-accent: 48 100% 96%;
+    --sidebar-accent-foreground: 40 20% 15%;
+    --sidebar-border: 48 20% 88%;
+    --sidebar-ring: 45 100% 50%;
+
+    --app-from: 48 100% 98%;
+    --app-to: 45 100% 96%;
+  }
+
+  .dark {
+    --background: 40 20% 8%;
+    --foreground: 50 80% 90%;
+
+    --card: 40 20% 10%;
+    --card-foreground: 50 80% 90%;
+
+    --popover: 40 20% 12%;
+    --popover-foreground: 50 80% 90%;
+
+    --primary: 50 100% 55%;        /* glowing yellow */
+    --primary-foreground: 40 20% 10%;
+
+    --secondary: 45 20% 20%;
+    --secondary-foreground: 50 80% 90%;
+
+    --muted: 40 15% 18%;
+    --muted-foreground: 45 40% 70%;
+
+    --accent: 50 25% 20%;
+    --accent-foreground: 50 80% 90%;
+
+    --destructive: 0 62% 40%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 40 15% 18%;
+    --input: 40 15% 18%;
+    --ring: 50 100% 55%;
+
+    /* Sidebar */
+    --sidebar-background: 40 20% 10%;
+    --sidebar-foreground: 50 80% 90%;
+    --sidebar-primary: 50 100% 55%;
+    --sidebar-primary-foreground: 40 20% 10%;
+    --sidebar-accent: 45 20% 18%;
+    --sidebar-accent-foreground: 50 80% 90%;
+    --sidebar-border: 40 15% 18%;
+    --sidebar-ring: 50 100% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
